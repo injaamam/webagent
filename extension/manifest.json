@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "120",
+  "name": "Webagent",
+  "version": "0.1.0",
+  "description": "Use your signed-in AI chat to draft replies and fill forms on the current site.",
+  "permissions": ["sidePanel", "scripting", "storage", "tabs"],
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "action": {"default_title": "Open Webagent"},
+  "side_panel": {"default_path": "panel.html"}
+}

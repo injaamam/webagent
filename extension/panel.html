@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Webagent</title><link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">w</span>Webagent</div>
+<select id="provider" aria-label="AI provider"><option>ChatGPT</option><option>Claude</option></select></header>
+<nav aria-label="Workspace"><button id="assistantTab" aria-pressed="true">Assistant</button><button id="knowledgeTab" aria-pressed="false">Personal knowledge</button></nav>
+<main id="assistant">
+<section class="site"><span class="eyebrow">CURRENT WEBSITE</span><h1 id="siteName">Reading tab…</h1>
+<p id="pageTitle"></p></section>
+<div class="row heading"><h2>Site conversation</h2><button id="reset" class="quiet">＋ New chat</button></div>
+<div id="history" aria-live="polite"></div>
+<div id="empty"><span class="spark" aria-hidden="true">✦</span><h3>What needs doing here?</h3>
+<p>Choose a task or write an instruction for this page.</p></div>
+<div class="presets"><button id="fill">Fill form <span>↗</span></button><button id="reply">Draft reply <span>↗</span></button></div>
+<form id="task"><label for="instruction">Instruction</label>
+<textarea id="instruction" rows="3" maxlength="8000" placeholder="What would you like me to do?"></textarea>
+<button id="run" class="primary">Run on this page <span>→</span></button></form>
+<p id="feedback" role="status"></p>
+<label class="auto"><input id="auto" type="checkbox"> Run automatically on visits to this site</label>
+<p class="hint" id="sharing"></p>
+</main>
+<main id="knowledge" hidden><section class="site"><span class="eyebrow">PERSONAL CONTEXT</span><h1>Personal knowledge</h1><p>These details travel with your instructions to your selected provider.</p></section>
+<form id="notesForm"><label for="notes">My notes</label><textarea rows="7" id="notes" maxlength="12000" placeholder="Add your name, work, or writing preferences…"></textarea><button class="primary">Save notes <span>↗</span></button></form>
+<p id="saved" role="status"></p><h2>Learned from instructions</h2><div id="learned"></div></main>
+<script type="module" src="panel.js"></script>
+</body></html>
