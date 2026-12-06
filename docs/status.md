@@ -1,5 +1,6 @@
 # Status
 
-- Built the unpacked Chrome extension. Load the `extension` folder.
-- ChatGPT and Claude adapters, per-site chats, form filling, reply drafts, personal notes and opt-in automatic visits are implemented.
-- Chrome smoke test and simulated workflows passed. Live signed-in provider runs still need verification.
+- v0.2.2 uses Chrome 155+ split view for native ChatGPT or Claude beside the form. Type instructions directly in chat.
+- Apply the visible reply, send prose back for field matching, or choose one destination. Copying context preserves pending replies.
+- Settings, personal knowledge, per-site chats and optional automatic visits are available.
+- Google Forms text, radio, checkbox and dropdown answers verified in a local viewer replay. Live signed-in accounts remain unverified.

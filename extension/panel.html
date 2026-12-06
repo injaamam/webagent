@@ -11,14 +11,10 @@
 <main id="assistant">
 <section class="site"><span class="eyebrow">CURRENT WEBSITE</span><h1 id="siteName">Reading tab…</h1>
 <p id="pageTitle"></p></section>
-<div class="row heading"><h2>Site conversation</h2><button id="reset" class="quiet">＋ New chat</button></div>
-<div id="history" aria-live="polite"></div>
-<div id="empty"><span class="spark" aria-hidden="true">✦</span><h3>What needs doing here?</h3>
-<p>Choose a task or write an instruction for this page.</p></div>
-<div class="presets"><button id="fill">Fill form <span>↗</span></button><button id="reply">Draft reply <span>↗</span></button></div>
-<form id="task"><label for="instruction">Instruction</label>
-<textarea id="instruction" rows="3" maxlength="8000" placeholder="What would you like me to do?"></textarea>
-<button id="run" class="primary">Run on this page <span>→</span></button></form>
+<div class="row heading"><h2>Chat beside this page</h2></div>
+<p class="hint">Type instructions in the provider’s chat. Drag the divider to resize it. Webagent attaches this page when you send.</p>
+<button id="open" class="primary">Open chat beside page</button>
+<button id="reset" class="quiet">Start a new site chat</button>
 <p id="feedback" role="status"></p>
 <label class="auto"><input id="auto" type="checkbox"> Run automatically on visits to this site</label>
 <p class="hint" id="sharing"></p>

@@ -1,12 +1,39 @@
 {
   "manifest_version": 3,
-  "minimum_chrome_version": "120",
+  "minimum_chrome_version": "155",
   "name": "Webagent",
-  "version": "0.1.0",
+  "version": "0.2.2",
   "description": "Use your signed-in AI chat to draft replies and fill forms on the current site.",
-  "permissions": ["sidePanel", "scripting", "storage", "tabs"],
-  "host_permissions": ["https://*/*", "http://*/*"],
-  "background": {"service_worker": "background.js", "type": "module"},
-  "action": {"default_title": "Open Webagent"},
-  "side_panel": {"default_path": "panel.html"}
+  "permissions": [
+    "sidePanel",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Open Webagent"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://claude.ai/*"
+      ],
+      "js": [
+        "provider.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
 }
